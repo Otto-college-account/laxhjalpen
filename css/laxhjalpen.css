@@ -5,6 +5,7 @@ html {
 }
 
 body {
+    font-family: "Helvetica Neue", "Liberation Sans", Calibri, Arial, sans-serif;
     margin: auto;
     max-width: 860px;
     font-family: sans-serif;
@@ -19,8 +20,17 @@ header {
     text-align: center;
 }
 
+h1 {
+    font-family: 'Merienda', cursive;
+}
+
 .startpage h1 {
     font-size: 500%;
+}
+
+h1::first-letter {
+    color: #00AF64
+
 }
 
 .tagline {
@@ -32,6 +42,7 @@ header {
 }
 
 .menu h2 {
+    font-family: 'Merienda', cursive;
     margin: 0 0 1em;
     padding: 2em 0;
     background-color: #F5F5F5;
@@ -76,4 +87,20 @@ footer {
 .menu a:active {
     text-decoration: underline;
     color: #FF4900;
+}
+
+.startpage .logo {
+    width: 235px;
+    height: 198px;
+}
+
+.hwrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+hwrap > a {
+    margin-right: 30px;
 }
